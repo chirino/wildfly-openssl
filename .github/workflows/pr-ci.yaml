@@ -51,7 +51,7 @@ jobs:
       run: |
         export PATH="/usr/local/opt/openssl@3/bin:$PATH"
         openssl version
-        mvn -B package --file pom.xml -Dorg.wildfly.openssl.path="/usr/local/opt/openssl@3/lib"
+        mvn -B package --file pom.xml
     - if: matrix.os == 'ubuntu-latest'
       name: Build with Maven (Ubuntu)
       run: |
